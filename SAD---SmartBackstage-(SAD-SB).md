@@ -231,6 +231,9 @@ schedule(day的范围为1-7):
 
 // post
 exports.onEditSchedule = function(request, response) {
+
+```
+接收POST数据：doctorId,schedule
 schedule(day的范围为1-7):
 {
 	{
@@ -245,9 +248,6 @@ schedule(day的范围为1-7):
 		"evening": true
 	}
 }
-```
-接收POST数据：doctorId,schedule
-
 调用排班相关的接口
 完成后跳转到/backstage/doctor/<doctor-id>/edit_schedule，添加成功提示complete
 没有界面
