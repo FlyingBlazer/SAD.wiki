@@ -8,8 +8,11 @@ block content
     p ...
 ```
 
+也可以参考 `sb_home.jade`（访问地址：`/backstage`）
+
 ### 页面对照表
 
+- 欢迎页面 `sb_home.jade`
 - 医院管理 `sb_hospitals.jade`
 - 用户审核 `sb_users.jade`
 - 科室管理 `sb_departments.jade`
