@@ -44,10 +44,10 @@ Tasks
 
 开发[文档](https://github.com/buaayz/SAD/wiki/SAD---SmartBackstage-(SAD-SB))
 
+- 医生管理：宋任飞
 - 医院管理：徐少峰
-- 用户审核：刘笑然
 - 科室管理：徐少峰
+- 用户审核：刘笑然
 - 预约管理：刘笑然
 - 修改密码：刘笑然
-- 医生管理：宋任飞
 - Web 服务器：朱公朴
