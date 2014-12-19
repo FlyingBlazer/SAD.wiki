@@ -36,7 +36,7 @@ exports.login = function(request, response) {
 exports.onLogin = function(request, response) {
 
 ```
-接收POST方式发送的数据：
+接收POST方式发送的数据(password为)：
 username,password
 调用管理员登陆接口
 成功就跳转到/backstage(并写cookie)
@@ -69,6 +69,32 @@ username,originalPassword,newPassword
 调用修改密码接口
 完成后跳转到/backstage/account，添加成功提示complete或失败提示wrong_credential
 没有界面
+```
+};
+
+exports.hospitals = function(request, response) {
+
+```
+渲染管理医院页面（sb_hospitals.jade）
+传参：
+list:(2-2-1)
+[
+    {
+      "id": 1,
+      "name": "协和医院",
+      "level": "三级甲等", (REV#2~1#)
+      "province": "北京",
+      "city": "北京",
+      "address": "xxxx",
+      "telephone": "xxxx",
+      "website": "www.google.com",
+      "description": "这是一家好医院"
+    },{
+      "id": 2,
+      "name": "昌平医院",
+      ...
+    }
+]
 ```
 };
 
@@ -163,6 +189,18 @@ list:(3-1-7)
 		"doctor_name"："程序"
 	}
 ]
+```
+};
+
+
+exports.addHospital = function(request, response) {
+
+```
+接收POST方式发送的数据：
+name,level,province,address,telephone,website
+调用2-1-3接口
+完成后跳转到/backstage/hospitals，添加成功提示complete
+没有界面
 ```
 };
 
