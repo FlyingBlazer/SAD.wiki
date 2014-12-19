@@ -184,19 +184,17 @@ exports.addDoctor = function(request, response) {
 name, hospitalId, departmentId, description, title, price, timeSlots
 其中timeSlots为上班时间，格式是一个JSON字符串(day的范围为1-7)：
 {
-	{
-		"day": 1,
-		"morning": true,
-		"afternoon": true,
-		"evening": false
-	},{
-		"day": 2,
-		"morning": true,
-		"afternoon": true,
-		"evening": true
-	}
+	"day": [
+		[0, 1, 0],
+		[1, 0, 1],
+		[1, 0, 1],
+		[1, 0, 1],
+		[1, 0, 1],
+		[1, 0, 1],
+		[1, 0, 1]
+	]
 }
-调用2-2-2以及和排班相关的接口
+可调用2-2-2以及2-2-6-2接口
 完成后跳转到/backstage/account，添加成功提示complete
 没有界面
 ```
@@ -212,43 +210,39 @@ doctorId：医生 id
 doctorName：姓名
 doctorHospital：医院
 doctorDepartment：部门
-schedule(day的范围为1-7):
+schedule(调2-2-6-1接口):
 {
-	{
-		"day": 1,
-		"morning": true,
-		"afternoon": true,
-		"evening": false
-	},{
-		"day": 2,
-		"morning": true,
-		"afternoon": false,
-		"evening": true
-	}
+    "week": [
+		[1, 0, 1],				//周一  上午，下午，晚上
+		[0, 1, 1],
+		[0, 1, 1],
+		[0, 0, 1],
+		[0, 0, 0],
+		[1, 1, 1],
+		[1, 1, 0]				//周日
+	],
+	"temp": [ {
+		"date": "2014-12-12",
+		"period": 0,
+		"isWorking": true		//临时加班
+	}, {
+		"date": "2014-12-12",
+		"period": 2,
+		"isWorking": false		//临时休假
+	}, 
+	......
+	]
 }
 ```
 };
 
-exports.onEditSchedule = function(request, response) {
+exports.modifyTempWorking = function(request, response) {
 
 ```
-接收POST数据：doctorId,schedule
-schedule(day的范围为1-7):
-{
-	{
-		"day": 1,
-		"morning": true,
-		"afternoon": true,
-		"evening": false
-	},{
-		"day": 2,
-		"morning": true,
-		"afternoon": false,
-		"evening": true
-	}
-}
-调用排班相关的接口
-完成后跳转到/backstage/doctor/<doctor-id>/edit_schedule，添加成功提示complete
+接收POST数据：doctorId,action,date,period
+action为add或delete
+调用2-2-6-5, 2-2-6-6接口
+完成后跳转到/backstage/doctor/<doctor-id>/edit_schedule，添加成功提示add_complete或者delete_complete
 没有界面
 ```
 };
