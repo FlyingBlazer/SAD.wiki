@@ -20,7 +20,7 @@ SAD - SmartBackstage (SAD-SB)
 exports.home = function(request, response) {
 
 ```
-渲染主页（home.jade）
+渲染主页（sb_home.jade）
 无需额外操作
 ```
 };
@@ -28,7 +28,7 @@ exports.home = function(request, response) {
 exports.login = function(request, response) {
 
 ```
-渲染登录页（login.jade）
+渲染登录页（sb_login.jade）
 无需额外操作
 ```
 };
@@ -57,7 +57,7 @@ exports.logout = function(request, response) {
 exports.changePassword = function(request, response) {
 
 ```
-渲染修改密码页（changePassword.jade）
+渲染修改密码页（sb_changePassword.jade）
 ```
 };
 
@@ -75,7 +75,7 @@ username,originalPassword,newPassword
 exports.departments = function(request, response) {
 
 ```
-渲染管理科室页面（departments.jade）
+渲染管理科室页面（sb_departments.jade）
 传参：
 list:(2-3-1)
 [
@@ -98,7 +98,7 @@ list:(2-3-1)
 exports.doctors = function(request, response) {
 
 ```
-渲染管理医生页面（doctors.jade）
+渲染管理医生页面（sb_doctors.jade）
 传参：
 departments:(2-3-1)
 [
@@ -141,7 +141,7 @@ list:(2-2-1,需要合并一下)
 exports.reservations = function(request, response) {
 
 ```
-渲染管理预约页面（reservations.jade）
+渲染管理预约页面（sb_reservations.jade）
 传参：
 list:(3-1-7)
 [
@@ -205,7 +205,7 @@ name, hospitalId, departmentId, description, title, price, timeSlots
 exports.editSchedule = function(request, response) {
 
 ```
-渲染编辑排班页面（edit-schedule.jade）
+渲染编辑排班页面（sb_edit-schedule.jade）
 接收URL参数id（为医生id）
 传参：
 doctorId：医生 id
@@ -229,7 +229,6 @@ schedule(day的范围为1-7):
 ```
 };
 
-// post
 exports.onEditSchedule = function(request, response) {
 
 ```
