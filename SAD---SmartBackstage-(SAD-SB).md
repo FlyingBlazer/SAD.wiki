@@ -196,8 +196,60 @@ name, hospitalId, departmentId, description, title, price, timeSlots
 		"evening": true
 	}
 }
-调用2-2-2接口
+调用2-2-2以及和排班相关的接口
 完成后跳转到/backstage/account，添加成功提示complete
+没有界面
+```
+};
+
+exports.editSchedule = function(request, response) {
+
+```
+渲染编辑排班页面（edit-schedule.jade）
+接收URL参数id（为医生id）
+传参：
+doctorId：医生 id
+doctorName：姓名
+doctorHospital：医院
+doctorDepartment：部门
+schedule(day的范围为1-7):
+{
+	{
+		"day": 1,
+		"morning": true,
+		"afternoon": true,
+		"evening": false
+	},{
+		"day": 2,
+		"morning": true,
+		"afternoon": false,
+		"evening": true
+	}
+}
+```
+};
+
+// post
+exports.onEditSchedule = function(request, response) {
+schedule(day的范围为1-7):
+{
+	{
+		"day": 1,
+		"morning": true,
+		"afternoon": true,
+		"evening": false
+	},{
+		"day": 2,
+		"morning": true,
+		"afternoon": false,
+		"evening": true
+	}
+}
+```
+接收POST数据：doctorId,schedule
+
+调用排班相关的接口
+完成后跳转到/backstage/doctor/<doctor-id>/edit_schedule，添加成功提示complete
 没有界面
 ```
 };
