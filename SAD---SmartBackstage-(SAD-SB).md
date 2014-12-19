@@ -10,7 +10,7 @@ block content
 
 也可以参考 `sb_home.jade`（访问地址：`/backstage`）
 
-所有表单编辑功能均直接调用 SAD-API 实现。添加功能均 POST 到 Web 服务器的响应页面（见下文），Web 服务器会负责跳转回来。添加功能不要使用 AJAX。
+所有表单编辑功能均直接调用 SAD-API 实现。添加功能均 POST 到 Web 服务器的对应页面（见下文），Web 服务器会负责跳转回来（添加功能不要使用 AJAX）。
 
 ### 页面对照表
 
@@ -104,24 +104,25 @@ block content
 参考如下标记，即可生成排版整齐漂亮的表格：
 
 ```
-    <form>
-        <div class="form-group">
-            <div class="prompt">
-                <label for="publishDate">布置日期</label>
-            </div>
-            <div class="control">
-                <input class="form-control" type="text" name="publishDate" id="publishDate" required>
-            </div>
+<form>
+    <div class="form-group">
+        <div class="prompt">
+            <label for="publishDate">布置日期</label>
         </div>
-        <div class="form-group">
-            <div class="prompt">
-                <label for="dueDate">截止日期</label>
-            </div>
-            <div class="control">
-                <input class="form-control" type="text" name="dueDate" id="dueDate">
-            </div>
+        <div class="control">
+            <input class="form-control" type="text" name="publishDate" id="publishDate" required>
         </div>
-        <button type="submit" class="button submit-button green-button button-with-icon"><i class="fa fa-plus"></i> 添加</button>
+    </div>
+    <div class="form-group">
+        <div class="prompt">
+            <label for="dueDate">截止日期</label>
+        </div>
+        <div class="control">
+            <input class="form-control" type="text" name="dueDate" id="dueDate">
+        </div>
+    </div>
+    <button type="submit" class="button submit-button green-button button-with-icon"><i class="fa fa-plus"></i> 添加</button>
+</form>
 ```
 
 ## 页面参数文档
