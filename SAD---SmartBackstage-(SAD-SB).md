@@ -46,6 +46,7 @@ block content
 
 ### 关于样式
 
+- 虽然系统不内置 Bootstrap 的 CSS 样式，但是内置了我精心准备的 CSS 文件，因此对于基本功能是够用的。
 - 页面统一以一个`h2`开头，为页面标题
 - `input`元素、`textarea`元素都添加`form-control`类
 - `table`添加`table table-striped table-bordered table-hover`类
@@ -56,6 +57,45 @@ block content
   - 灰色：添加`gray-button`类
 - 标签可以添加`label`类，并且有多色可选：`green-label`、`blue-label`、`gray-label`、`gblue-label`、`lblue-label`、`yellow-label`、`red-label`（均为类名）。如果想使用小号标签，可以添加`xs-label`类
 - 页面专用 CSS 可以另外建立文件
+
+#### tab 分页
+
+对于医院、科室、医生管理，涉及管理现有记录和添加新记录两部分。出于后台用户体验的一致性考虑，统一使用 tab 分页的方式实现。
+
+效果可参考：[医生管理页面](http://localhost:3000/backstage/doctors)
+
+实现起来非常简单，不需要写 JavaScript 代码。方法如下：
+
+```
+extends ./sb_layout
+
+block content
+   h2 医生管理
+
+   ul.nav.nav-tabs(role='tablist')
+      li.active(role='presentation')
+         a(href='#panel-manage', role='tab', data-toggle='tab') 现有医生管理
+      li(role='presentation')
+         a(href='#panel-add', role='tab', data-toggle='tab') 添加医生
+
+   div.tab-content
+      div#panel-manage.tab-pane.fade.in.active
+         h3 现有医生管理
+         table#doctor-table.table.table-striped.table-bordered.table-hover
+            thead
+               tr
+                  th id
+                  th 姓名
+                  th 所属科室
+                  th 职称
+                  th 描述
+                  th 操作
+            tbody
+
+
+      div#panel-add.tab-pane.fade
+         h3 添加医生
+```
 
 ## 页面参数文档
 
