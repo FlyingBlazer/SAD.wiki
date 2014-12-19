@@ -284,3 +284,32 @@ action为add或delete
 没有界面
 ```
 };
+
+exports.users = function (request, response) {
+
+```
+渲染审核用户页面（sb_users.jade）
+传参：
+list: (1-2-1)
+    [
+        {
+            "user_id": 233,
+            "username": "rongzimeng",
+            "id": "13100219930415461X",
+            "name": "荣芓萌",
+            "phone": "13332333233",
+            "email": "rongzimeng@db.com",
+            "ip": "127.0.0.1"
+        },
+        {
+            "user_id": 2333,
+            "username": "saaby",
+            "id": "111111111111111111",
+            "name": "萌芓荣",
+            "phone": "13332333233",
+            "email": "rongzimeng@db.com",
+            "ip": "127.0.0.1"
+        }
+    ]
+```
+};
