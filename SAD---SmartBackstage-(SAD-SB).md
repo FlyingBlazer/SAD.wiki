@@ -1,5 +1,60 @@
-SAD - SmartBackstage (SAD-SB)
-===
+## 开发方法
+
+所有后台页面都用`sb_layout.jade`模版，只需要定义`content`block，在其中直接写内容即可，不用写页面头部、侧边栏、脚部。例如：
+
+```
+extends ./sb_layout
+block content
+    p ...
+```
+
+### 页面对照表
+
+- 医院管理 `sb_hospitals.jade`
+- 用户审核 `sb_users.jade`
+- 科室管理 `sb_departments.jade`
+- 医生管理 `sb_doctors.jade`
+- 排班编辑 `sb_edit-schedule.jade`
+- 预约管理 `sb_reservations.jade`
+- 修改密码 `sb_changePassword.jade`
+
+### 插件
+
+系统已经内置如下 CSS/JavaScript 插件，可以直接使用：
+
+- Font Awesome
+- jQuery
+- Toastr Notifications
+- iCheck
+- Select2
+- jQuery Validate
+- Bootstrap Editable
+- DataTables
+- Bootstrap 的所有 JavaScript 插件
+
+注意：**系统没有内置 Bootstrap 的 CSS 样式**。
+
+#### 插件的使用
+
+- 表格展示请使用 DataTables，[文档](http://www.datatables.net)
+- 表格信息编辑请使用 Bootstrap Editable 插件，[文档](http://vitalets.github.io/bootstrap-editable/)
+- 表单验证请使用 jQuery Validation，[文档](http://jqueryvalidation.org)
+- 通过 URL 参数传递的提示信息不需要处理，由我统一实现
+
+### 关于样式
+
+- 页面统一以一个`h2`开头，为页面标题
+- `input`元素、`textarea`元素都添加`form-control`类
+- `table`添加`table table-striped table-bordered table-hover`类
+- 按钮（`button`元素）添加`button`类，并且有几种颜色可以选择：
+  - 绿色：添加`green-button`类
+  - 红色：添加`red-button`类
+  - 蓝色：添加`blue-button`类
+  - 灰色：添加`gray-button`类
+- 标签可以添加`label`类，并且有多色可选：`green-label`、`blue-label`、`gray-label`、`gblue-label`、`lblue-label`、`yellow-label`、`red-label`（均为类名）。如果想使用小号标签，可以添加`xs-label`类
+- 页面专用 CSS 可以另外建立文件
+
+## 页面参数文档
 
 所有页面都传的参数：
 
