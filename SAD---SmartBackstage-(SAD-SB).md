@@ -141,7 +141,7 @@ block content
 
 很多页面：
 
-- 包括`login,changePassword,departments,doctors,reservations`
+- 包括`login,changePassword,hospital,departments,doctors,reservations`
 - 可以在URL中传一个`:initTimestamp/:msgType/:message`参数，分别表示消息发送时间（当前posix timestamp，精确到秒），信息类型（`success`/`fail`），以及提示信息（用代号表示）。这些也要作为参数传递。
 - 上述页面如果 URL 参数为空，传递给 jade 的参数也要空，但是不能不传。
 
@@ -408,17 +408,6 @@ schedule(调2-2-6-1接口):
 	......
 	]
 }
-```
-};
-
-exports.modifyTempWorking = function(request, response) {
-
-```
-接收POST数据：doctorId,action,date,period
-action为add或delete
-调用2-2-6-5, 2-2-6-6接口
-完成后跳转到/backstage/doctor/<doctor-id>/edit_schedule，添加成功提示add_complete或者delete_complete
-没有界面
 ```
 };
 
