@@ -206,9 +206,9 @@ source: [SAD-API](https://www.icloud.com/pages/AwBWCAESELfscGqh251x72dVAPw-RTAaK
         "day": "星期二"
       },
       "slot": {
-        "morning": true,
-        "afternoon": true,
-        "evening": false
+        "morning": [true, 20, 5],
+        "afternoon": [true, 20, 6],
+        "evening": [false, 0, 0]
       }
     },
     {
@@ -219,9 +219,9 @@ source: [SAD-API](https://www.icloud.com/pages/AwBWCAESELfscGqh251x72dVAPw-RTAaK
         "day": "星期三"
       },
       "slot": {
-        "morning": true,
-        "afternoon": true,
-        "evening": false
+        "morning": [true, 20, 5],
+        "afternoon": [true, 20, 6],
+        "evening": [false, 0, 0]
       }
     },
     {},
@@ -307,16 +307,22 @@ username
 
 source: [SAD-API](https://www.icloud.com/pages/AwBWCAESELfscGqh251x72dVAPw-RTAaKoOre-SBt5dgGHzNMk7dkN4oP1JI58OaQ1SRQgTxXmC4Vi3UCMwYyXygtwMCUCAQEEIOH8qz7PGiWSArWvJsrXyn4gJeOs2Jg77huO9tu6--oH#SAD_API) 3-1-5
 
+备注：status的含义见 SAD－API 3-1-1
+
 ```
 {
+  "code": 0,
+  "message": "success",
   "reservation_id": 12345,
   "date": "2014-12-25",
   "period": "morning",
   "hospital_name": "XX hospital",
   "department_name": "psychology",
+  "doctor_id": 1,
   "doctor_name": "szm",
-  "price": "998.00"
-  "status": "在线支付，已付款"
+  "price": "998.00",
+  "status": "000000",
+  "status_msg": "在线支付，已付款",
   "submission_date": "2014-12-15 15:11:00" 
 }
 ```
