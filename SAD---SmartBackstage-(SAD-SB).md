@@ -130,8 +130,10 @@ block content
 所有页面都传的参数：
 
 - `username`(管理员用户名)
+- `userId`(管理员用户ID)
 - `hospitalId`(所管理医院的ID)
 - `hospitalName`(所管理医院的名称)
+- `businessServer`(业务服务器host+port, e.g`localhost:3001`)
 
 所有页面：
 
