@@ -334,7 +334,7 @@ exports.addHospital = function(request, response) {
 
 ```
 接收POST方式发送的数据：
-name,level,province,address,telephone,website
+name,level,province,address,telephone,website,description
 调用2-1-3接口
 完成后跳转到/backstage/manage-hospitals，添加成功提示complete
 没有界面
