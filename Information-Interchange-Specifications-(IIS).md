@@ -1,6 +1,3 @@
-Information Interchange Specifications (IIS)
-===
-
 ## index
 
 选择省份，链接到地址`/choose-location/beijing`（将`beijing`替换为省份名称）。
