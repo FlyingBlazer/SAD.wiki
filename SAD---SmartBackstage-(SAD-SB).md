@@ -301,18 +301,26 @@ list:(3-1-7)
 		"reservation_id":12345,
 		"time":"2014-12-16 08:50:00",
 		"price":"23.33",
-		"status":"未付款",
+		"status":"000000",
+  		"status_msg": "在线支付，已付款",
 		"hospital_name":"XX hospital",
 		"department_name"："psychology",
-		"doctor_name"："杨伟"
+		"doctor_name"："杨伟",
+		"user_name": "渣诚",
+		"user_phone": "18622222222",
+		"user_sid": "12010319921000100X"
 	},{
 		"reservation_id":12345,
 		"time":"2014-12-16 08:50:00",
 		"price":"23.33",
-		"status":"未付款",
+		"status":"000000",
+  		"status_msg": "在线支付，已付款",
 		"hospital_name":"XX hospital",
 		"department_name"："psychology",
-		"doctor_name"："程序"
+		"doctor_name"："杨伟",
+		"user_name": "渣诚",
+		"user_phone": "18622222222",
+		"user_sid": "12010319921000100X"
 	}
 ]
 ```
