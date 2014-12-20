@@ -384,23 +384,25 @@ doctorHospital：医院
 doctorDepartment：部门
 schedule(调2-2-6-1接口):
 {
-    "week": [
-		[1, 0, 1],				//周一  上午，下午，晚上
-		[0, 1, 1],
+	"code": 0,
+	"message": "success",
+      "week":  [                      //容量，0表示不上班
+		[10, 0, 10],			//周一  上午，下午，晚上
+		[0, 10, 10],
 		[0, 1, 1],
 		[0, 0, 1],
 		[0, 0, 0],
 		[1, 1, 1],
 		[1, 1, 0]				//周日
 	],
-	"temp": [ {
+	"temp": [{
 		"date": "2014-12-12",
-		"period": 0,
-		"isWorking": true		//临时加班
+		"period": 1,
+           "capacity": 20 //临时加班	
 	}, {
 		"date": "2014-12-12",
-		"period": 2,
-		"isWorking": false		//临时休假
+		"period": 3,
+           "capacity": 0 //临时休假
 	}, 
 	......
 	]
