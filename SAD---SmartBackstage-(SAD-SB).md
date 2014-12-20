@@ -354,9 +354,8 @@ exports.addDoctor = function(request, response) {
 ```
 接收POST方式发送的数据：
 name, hospitalId, departmentId, description, title, price, timeSlots
-其中timeSlots为上班时间，格式是一个JSON字符串(day的范围为1-7)：
-{
-	"week": [
+其中timeSlots为上班时间，格式是一个JSON字符串：
+[
 		[0, 10, 0],
 		[14, 0, 41],
 		[15, 0, 11],
@@ -364,9 +363,7 @@ name, hospitalId, departmentId, description, title, price, timeSlots
 		[51, 0, 51],
 		[14, 0, 31],
 		[11, 0, 1]
-	],
-	"adminId": 123
-}
+]
 可调用2-2-2以及2-2-6-2接口
 完成后跳转到/backstage/account，添加成功提示complete
 没有界面
