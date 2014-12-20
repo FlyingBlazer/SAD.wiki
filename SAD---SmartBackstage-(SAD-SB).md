@@ -141,7 +141,7 @@ block content
 
 很多页面：
 
-- 包括`login,changePassword,hospital,departments,doctors,reservations`
+- 包括`login,changePassword,hospital,departments,doctors`
 - 可以在URL中传一个`:initTimestamp/:msgType/:message`参数，分别表示消息发送时间（当前posix timestamp，精确到秒），信息类型（`success`/`fail`），以及提示信息（用代号表示）。这些也要作为参数传递。
 - 上述页面如果 URL 参数为空，传递给 jade 的参数也要空，但是不能不传。
 
