@@ -12,16 +12,16 @@ general：
 医生排班表界面：
 - [ ] 医生排班表数据处理有问题（qbc）
 - [ ] 医生排班表应该显示还有多少可预约（qbc）
-- [ ] 刚注册未通过审核仍然可以预约（srf + qbc + zgp）
+- [ ] 刚注册未通过审核仍然可以预约（srf + qbc + zgp）Issue [#1](https://github.com/buaayz/SAD/issues/1)
 - [ ] 添加医生详细信息（qbc）
-- [ ] 预约数量限制没有实现（web服务器和前端没有处理错误信息）（qbc＋srf）
+- [ ] 预约数量限制没有实现（web服务器和前端没有处理错误信息）（qbc＋srf）Issue [#2](https://github.com/buaayz/SAD/issues/2)
 
 预约单界面：
 - [ ] 预约支付按钮不见了？（xsf）
 - [ ] 预约->支付->挂号单->打印挂号单 未实现（xsf）
 - [ ] 在预约当天无法取消订单（前台实现）（xsf）
 - [ ] 预约4-5个不同时间段就崩掉了
-- [ ] 同一个医生同一时段预约两次服务器就崩掉（srf＋qbc＋zgp）
+- [ ] 同一个医生同一时段预约两次服务器就崩掉（srf＋qbc＋zgp）Issue [#2](https://github.com/buaayz/SAD/issues/2)
 - [ ] 已取消可以再取消一次（若订单已取消应隐藏取消订单按钮）（xsf）
 
 许可协议：
