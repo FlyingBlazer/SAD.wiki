@@ -80,6 +80,14 @@ general：
 后台：
 - [ ] 后台处理信用度为0的用户
 
+页面update：
+- [ ] 主页：右边加一个主流医院快捷方式＋footer（srf）
+- [ ] hospital列表：加上按地域选择的框；搜索框；（qbc）
+- [ ] 医院详细信息界面：新建医院传图片＋科室信息（qbc）
+- [ ] 医生详细信息界面：＋医生详细信息（qbc）
+- [ ] 确认预约单信息界面：修改分界符信息（xsf）
+- [ ] 取号信息界面：上面加一个表示进度的东西（xsf）
+- [ ] 个人中心（lxr）
 ## 后台管理
 
 开发[文档](https://github.com/buaayz/SAD/wiki/SAD---SmartBackstage-(SAD-SB))
